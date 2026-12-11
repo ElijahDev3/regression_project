@@ -1,6 +1,5 @@
 gradio
 scikit-learn
 pandas
-matplotlib
-seaborn
-Catboost
+numpy
+catboost

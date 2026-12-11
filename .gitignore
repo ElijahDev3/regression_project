@@ -1,0 +1,6 @@
+.gradio/
+catboost_info/
+__pycache__/
+*.pyc
+.venv/
+venv/
